@@ -56,6 +56,10 @@ const handleLogout = () => {
   userStore.logout()
   window.location.href = '/'
 }
+
+onMounted(() => {
+  userStore.loadUserInfo()
+})
 </script>
 
 <style scoped lang="scss">

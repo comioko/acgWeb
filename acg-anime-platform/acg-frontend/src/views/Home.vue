@@ -47,6 +47,7 @@
 <script setup>
 import { videoApi } from '@/api'
 
+const router = useRouter()
 const banners = ref([])
 const hotVideos = ref([])
 const latestVideos = ref([])
@@ -62,7 +63,7 @@ const loadData = async () => {
 }
 
 const goToVideo = (id) => {
-  useRouter().push(`/video/${id}`)
+  router.push(`/video/${id}`)
 }
 
 onMounted(() => {

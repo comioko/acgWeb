@@ -67,7 +67,7 @@ mybatis-plus:
 
 # JWT配置
 jwt:
-  secret: your-secret-key-change-this-in-production-min-256-bits
+  secret: ${JWT_SECRET:dev-only-secret-key-please-override-in-production-env}
   expiration: 604800000  # 7天（毫秒）
   header: Authorization
   prefix: Bearer
