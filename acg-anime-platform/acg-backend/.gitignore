@@ -1,0 +1,8 @@
+.DS_Store
+target/
+*.iml
+.idea/
+*.log
+application-dev.yml
+application-prod.yml
+application-local.yml

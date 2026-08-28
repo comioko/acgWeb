@@ -1,0 +1,11 @@
+.DS_Store
+*.log
+.idea/
+*.iml
+target/
+node_modules/
+dist/
+.env
+.env.local
+application-dev.yml
+application-prod.yml
